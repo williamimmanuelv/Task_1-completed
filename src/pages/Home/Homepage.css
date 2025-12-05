@@ -1,0 +1,41 @@
+body {
+  margin: 0%;
+  padding: 0%;
+}
+
+.first-text-sec {
+  align-items: center;
+  text-align: center;}
+  /* background-color: aqua; */
+  /* background-color: aqua; */
+
+
+.first-text-sec .text1 {
+  font-family: poppins, sans-serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-align: center;
+  align-items: center;
+  color: #333333;
+  padding-top: 10px;
+  margin: 0%;
+  /* padding: 10px; */
+}
+
+.first-text-sec .text1_2 {
+  font-family: poppins, sans-serif;
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: #0a4ebf;
+  margin: 0%;
+}
+
+.third_image_sec {
+  width: 100%;
+  padding-bottom: 10px;
+  
+}
+.third_image_secc {
+  width: 95%;
+  height: 100%;
+}
